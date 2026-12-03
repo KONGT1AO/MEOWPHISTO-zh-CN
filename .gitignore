@@ -1,0 +1,18 @@
+# 禁止向 Git 历史提交压缩包与二进制资源（请走 GitHub Releases 附件分发）
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.ttf
+*.otf
+
+# 内部作业规范与临时文件
+AGENTS.md
+GIT_PUSH_RULES.md
+HANDOFF_SUMMARY.md
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
