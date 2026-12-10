@@ -4,6 +4,36 @@
 
 ---
 
+## [v2026121001] - 2026-12-10（增量补丁包 · Patch）
+
+**发布文件**：`MEOWPHISTO_zh-CN_Patch_v2026121001.zip`（共 71 个文件）
+
+### 新增内容
+- **新人格 / E.G.O / 播报员 / 外观投影**：
+  - 新增人格 **黑兽 - 巳 魁首 默尔索**（`10516`，含技能/被动/状态、24 条语音与 118 条人格剧情 `StoryData/P10516.json`）；
+  - 新增人格 **醉手夜客 辛克莱**（`11018`，含技能/被动/状态、24 条语音与 59 条人格剧情 `StoryData/P11018.json`）；
+  - 新增 WAW E.G.O **污血泣泪 以实玛利**（`20811`，含技能/被动/状态与 6 条觉醒/侵蚀语音）；
+  - 新增播报员 **醉手夜客**（`61`，32 条播报语音）与外观投影 **`[外形投影] 轻蔑，敬畏` 良秀**（`40401`）；
+  - 补齐相关战斗气泡（52 条）、名片词条、扭蛋标题、商城礼包及单位关键词。
+- **但丁笔记第 14 篇**：新增 `StoryTheaterDanteNote_14.json` 与 `StoryTheaterDanteNoteDetail_14.json`（第十章西西弗百货、西西弗刑、经验罐头、泉、新九人会等设定条目）。
+- **8.5-1《切磋琢春》复刻活动与培养模式台词**：
+  - 新增 7 个复刻事件、战斗技能、被动、状态与 E.G.O 饰品文件（`*-cultivation-re.json`、`EGOgift_cultivation-BokGak.json`）；
+  - 新增 `ProjectGSSpeech.json`（贾惜春与辛克莱培养模式互动气泡 157 条）；
+  - 补齐 `CultivationEvent.json`（+6）与 `TutorialMainUIText.json`（+23）复刻与困难难度说明。
+- **镜像迷宫 8 & 图式构筑扩展**：
+  - 新增 `Skills_Abnormality_Mirror8-extreme.json`（11 条）与 `PanicInfo-Mirror8.json`（1 条）；
+  - 补齐 `Passives_Abnormality-mr8.json`（+41）、`BattleKeywords_Mirror8.json` / `Bufs_Mirror8.json`（+8）、`EGOgift_MirrorDungeon_8.json`（+5）与 `MirrorDungeonTheme-1.json`（+6：切磋琢春复刻、6 号线与 2 号线主题包等）；
+  - 补齐 `LimtochessUI.json`（+102，含 E.G.O 通用碎片、E.G.O 异想解析、E.G.O 自动编队、再次挑战等系统 UI）、`SchemaCraftChoice.json`（+2）与 `Skills_Enemy-schema.json`（+1）。
+
+### 存量机制与条目同步
+- `BattleKeywords.json` / `Bufs.json`：扩充 `HeishouComboCountHonglu`（黑兽丸染）全黑兽连携强化条目，同步 `BurstPoison`（咒杀【剧毒】）描述与 `GoldBuffet` / `SoundOfStorm` 字段。
+- `EGOgift_cultivation.json`：同步 `9821`（蒙蔽心扉的红布）新增鸿园的君主鸿璐专属效果、`9825`（切磋琢磨）新增家主候选人以实玛利专属效果。
+- `LimtochessUI.json`：同步 4 条界面文案调整（含移除失效占位符）并清理 2 条官方废弃条目。
+- `UnitKeyword.json` / `UnitKeyword-a1c9p3.json`：同步 11 条历史删除线头衔色值更新为 `#7d7d7d`。
+- 同步 16 个存量战斗被动与技能文件（`Passives-BossRaid`、`Passives_Abnormality*`、`Passives_Assist*`、`Passives_Enemy*`、`Skills_Abnormality*`、`Skills_Assist*`、`Skills_Enemy-cultivation`、`BattleKeywords-cultivation` / `Bufs-cultivation`）的官方数值与触发条件修订。
+
+---
+
 ## [v2026120301] - 2026-12-03（增量补丁包 · Patch）
 
 **发布文件**：`MEOWPHISTO_zh-CN_Patch_v2026120301.zip`（共 14 个文件）
