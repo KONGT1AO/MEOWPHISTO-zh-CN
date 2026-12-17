@@ -4,6 +4,29 @@
 
 ---
 
+## [v2026121701] - 2026-12-17（增量补丁包 · Patch）
+
+**发布文件**：`MEOWPHISTO_zh-CN_Patch_v2026121701.zip`（共 16 个文件）
+
+### 新增内容
+- **映射战斗][斗战射映 · 切磋琢春「醉手夜客」**：
+  - 新增 `BossRaidUI-5.json`（4 条：切磋琢春横幅/头目标题与 99 回合规则说明弹窗）；
+  - 扩充 `BattleKeywords-BossRaid.json` 与 `Bufs-BossRaid.json`（各 +16 条：映射[无音]、映射[无形]、苦难、谨遵师训、师父、精神觉醒、醉云、无念、护云、护云 - 春及醉手夜客士气低落/恐慌）；
+  - 扩充 `Skills_Abnormality-BossRaid.json`（+23 条：醉手夜客、黑兽 - 巳、家主贾惜春映射战斗技能）与 `Passives-BossRaid.json`（+13 条：打蛇当先取其首、血滴成河、前东部十剑、伺机而动、好酒、醉睡浪浪、家主等）；
+  - 扩充 `PanicInfo.json`（+1 条：`#1127` 醉手夜客）、`TutorialMainUIText.json`（+2 条：各战斗规定回合数教程）与 `UnlockCode-1.json`（+3 条：`#9130 / #913020 / #913021` 切磋琢春复刻及映射战斗解锁条件）。
+- **但丁笔记第 15 篇**：新增 `StoryTheaterDanteNote_15.json`（4 条：黑派、红派、褐派、虚无派）与 `StoryTheaterDanteNoteDetail_15.json`（7 条：`DanteNoteDetail_187 ~ 193`，第十章四派、库存整理与西西弗塔、巨人与金枝设定）。
+- **图式构筑 & 镜像迷宫**：
+  - `LimtochessUI.json`（+2 条）：新增 `limtochess_final_ego_generic_shards`（E.G.O 通用碎片数量）与 `limtochess_notice_ego_tier_up`（E.G.O 异想解析阶段提升提示）；
+  - `MirrorDungeonRentalName.json`（+1 条）：新增 `#41` 破裂租借编队名称。
+
+### 存量机制与条目同步
+- `LimtochessUI.json`：更新 `limtochess_egogrowth_notice_max`（「所有E.G.O均已达最高阶段。」）并清理 7 条上游废弃键。
+- `Passives_Abnormality-a1c10p3.json`（`#148504` 完美保存）：同步移除上游已删除的回合开始充能触发段落。
+- `Passives_Enemy-cultivation.json`（`#9102603` 倾听内在的自我…）：同步由「陷入混乱」改为「体力降至 70%」触发，并补充移除剩余混乱阈值描述。
+- `Personalities.json`：同步移除上游已删除的 `#40401` 良秀图式构筑 Beta 外观投影条目。
+
+---
+
 ## [v2026121001] - 2026-12-10（增量补丁包 · Patch）
 
 **发布文件**：`MEOWPHISTO_zh-CN_Patch_v2026121001.zip`（共 71 个文件）
